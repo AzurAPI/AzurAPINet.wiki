@@ -1,3 +1,3 @@
 
 # Classes
-[Ship(s)](/Ships.md)
+[Ship(s)](/Jan0660/AzurAPINet/wiki/Ships)
