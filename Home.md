@@ -1,1 +1,1 @@
-Welcome to the AzurAPINet wiki!
+# [Get started](/Jan0660/AzurAPINet/wiki/Get-Started)
