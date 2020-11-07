@@ -9,7 +9,7 @@ AzurAPIClient Client = new AzurAPIClient(new AzurAPIClientOptions());
 ```
 
 ### Using local database download
-1. [Download AzurAPI database](https://github.com/AzurAPI/azurapi-js-setup) 
+[Download AzurAPI database](https://github.com/AzurAPI/azurapi-js-setup) 
 
 Replace `DatabaseDirectory` with your path to the downloaded AzurAPI database with a slash at the end.
 For example: `@"D:\00.code\azurapi-js-setup\"`
