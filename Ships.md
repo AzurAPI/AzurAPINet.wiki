@@ -25,29 +25,4 @@ Client.GetShipByKoreanName("타카오");
 // by code
 Client.GetShipByCode("IJN Takao");
 ```
-## Available information about a ship
-* `WikiUrl`
-* `Id`
-* `Names`
-  * `en` - English
-  * `code` - The ship's code, example: `IJN Takao`
-  * `cn` - Chinese
-  * `jp` - Japanese
-  * `kr` - Korean
-* `Class`
-* `Nationality`
-* `HullType`
-* `Thumbnail`
-* `Rarity`
-* `Stars`
-* `Stats`
-* `Slots`
-* `EnhanceValue`
-* `ScrapValue`
-* `Skills`
-* `LimitBreaks`
-* `Construction`
-* `ObtainedFrom`
-* `Skins`
-* `Misc` - Miscellaneous
-* `Gallery`
+## [Available information about a ship](https://github.com/Jan0660/AzurAPINet/blob/master/AzurAPINet/Ships/Ship.cs)
