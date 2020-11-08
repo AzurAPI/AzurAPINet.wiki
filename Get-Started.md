@@ -51,4 +51,4 @@ Client.GetShipByKoreanName("타카오");
 Client.GetShipByCode("IJN Takao");
 ```
 # Everything else this wrapper can do
-Look at the sidebar lol
+Look at the sidebar or source code lol
